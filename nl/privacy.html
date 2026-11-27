@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#07090f">
   <meta name="referrer" content="no-referrer">
   <title>Privacy · AISQLI</title>
   <meta name="description" content="Privacybeleid van de website van AISQLI SRL.">
@@ -14,19 +15,29 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Naar de inhoud</a>
+
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="./"><img src="../img/logo.svg" alt="">AISQLI</a>
-      <nav class="nav">
-        <a href="./#diensten">Diensten</a>
-        <a href="./#contact">Contact</a>
-        <a class="lang" href="../confidentialite.html" hreflang="fr" lang="fr">FR</a>
-        <a class="lang" href="../en/privacy.html" hreflang="en" lang="en">EN</a>
+      <a class="brand" href="./"><img src="../img/logo-full.svg" alt="AISQLI, startpagina" width="88" height="29"></a>
+      <nav class="nav" aria-label="Hoofdnavigatie">
+        <div class="nav-links">
+          <a href="./#diensten">Diensten</a>
+          <a href="./#werkwijze">Werkwijze</a>
+          <a href="./#over-ons">Over ons</a>
+          <a href="./#faq">FAQ</a>
+        </div>
+        <div class="langs">
+          <a href="../confidentialite.html" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+          <span aria-current="true" lang="nl">NL</span>
+          <a href="../en/privacy.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="./#contact"><span class="long">Start een project</span><span class="short">Contact</span></a>
       </nav>
     </div>
   </header>
 
-  <main class="page">
+  <main class="page" id="main">
     <div class="wrap">
       <h1>Privacybeleid</h1>
       <p class="updated">Laatst bijgewerkt: 2 november 2026</p>
@@ -64,14 +75,45 @@
 
   <footer class="foot">
     <div class="wrap">
-      <span>© 2026 AISQLI SRL · Ondernemingsnummer 1037.976.610</span>
-      <nav>
-        <a href="juridisch.html">Juridische informatie</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="../confidentialite.html" hreflang="fr" lang="fr">Français</a>
-        <a href="../en/privacy.html" hreflang="en" lang="en">English</a>
-      </nav>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="./"><img src="../img/logo-full.svg" alt="AISQLI" width="98" height="32"></a>
+          <p>Mobiele apps, websites en webtools op maat, en advies over IT en artificiële intelligentie.</p>
+        </div>
+        <nav aria-labelledby="f-diensten">
+          <h2 id="f-diensten">Diensten</h2>
+          <ul>
+            <li><a href="./#mobiel">Mobiele apps</a></li>
+            <li><a href="./#web">Websites en webapps</a></li>
+            <li><a href="./#games">Mobiele games</a></li>
+            <li><a href="./#ai">Advies en AI</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-bedrijf">
+          <h2 id="f-bedrijf">Bedrijf</h2>
+          <ul>
+            <li><a href="./#over-ons">Over ons</a></li>
+            <li><a href="./#werkwijze">Werkwijze</a></li>
+            <li><a href="./#faq">FAQ</a></li>
+            <li><a href="mailto:contact@aisqli.com">contact@aisqli.com</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-info">
+          <h2 id="f-info">Informatie</h2>
+          <ul>
+            <li><a href="juridisch.html">Juridische informatie</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="../confidentialite.html" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="../en/privacy.html" hreflang="en" lang="en">English</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 AISQLI SRL · Ondernemingsnummer 1037.976.610</span>
+        <span>Geen cookies, geen trackers</span>
+      </div>
     </div>
+    <p class="foot-giant" aria-hidden="true">AISQLI</p>
   </footer>
 </body>
 </html>

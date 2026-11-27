@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2563EB"/>
-      <stop offset="1" stop-color="#06B6D4"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <path d="M19 47 L32 17 L45 47" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="32" cy="37" r="4" fill="#FFFFFF"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><title>AISQLI</title><defs><linearGradient id="g" x1="0" y1="12" x2="90" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#60A5FA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="#0B0F1A"/><rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="#fff" stroke-opacity=".1"/><g transform="translate(11.83 3.08) scale(0.4889)"><path d="M0 52 L15 12 L30 52 M45 12 V52 M81 17.5 C79 14 75.5 12 70.5 12 C64.5 12 60 15.5 60 21 C60 27 65 29 70.5 31.2 C76.5 33.6 82 36 82 42.5 C82 48.5 77 52 70.5 52 C65.5 52 61.5 49.8 59.5 46.5" fill="none" stroke="url(#g)" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(10.00 29.63) scale(0.4889)"><path d="M20 12 A20 20 0 1 1 19.99 12 M55 12 V52 H76 M90 12 V52" fill="none" stroke="url(#g)" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="30.5" y="45.5" width="11.5" height="9" rx="2.4" fill="#22D3EE"/></g></svg>
